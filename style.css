@@ -1216,3 +1216,13 @@ img {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+/* Avstånd mellan processkort och efterföljande rubrik */
+.process-grid + h2 {
+  margin-top: 60px;
+}
+
+@media (max-width: 800px) {
+  .process-grid + h2 {
+    margin-top: 40px;
+  }
+}

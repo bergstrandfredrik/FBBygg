@@ -465,6 +465,17 @@ Taksidan är ännu inte publicerad på main.
   innehåll och strukturerade data ska granskas före publicering.
 - Målet är fler relevanta offertförfrågningar och bygguppdrag.
 
+### Serviceavtal och återkommande kunder
+
+- Erbjuda individuellt anpassade serviceavtal och ramavtal.
+- Erbjuda både planerade servicebesök och byggservice vid behov.
+- Aktivt kontakta företag, fastighetsägare och bostadsrättsföreningar.
+- Prioritera långsiktiga samarbeten i nordvästra Skåne.
+- Skapa jämnare beläggning mellan större byggprojekt.
+- Ta fram avtalsmallar för återkommande serviceuppdrag.
+- Anpassa avtalsvillkor efter kundtyp och uppdrag.
+- Tillgänglighet och inställelsetider regleras individuellt.
+
 ### Målgrupper
 
 - Privatpersoner.
