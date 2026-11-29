@@ -1142,3 +1142,77 @@ button:focus-visible {
     margin-top: 30px;
   }
 }
+/* ========================================
+   RESPONSIV BREDDKORRIGERING
+======================================== */
+
+img {
+  max-width: 100%;
+}
+
+.hero,
+.service-hero,
+.about,
+.contact {
+  min-width: 0;
+}
+
+.hero > *,
+.service-hero > *,
+.about > *,
+.contact > *,
+.hero-gallery > *,
+.service-grid > *,
+.reference-grid > *,
+.process-grid > *,
+.trust-strip > *,
+.service-checklist > *,
+.before-after > * {
+  min-width: 0;
+}
+
+.hero-gallery,
+.before-after,
+.service-checklist {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.before-after--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contact-info,
+.service-content,
+.hero-copy {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 800px) {
+  .hero,
+  .service-hero,
+  .about,
+  .contact,
+  .project-grid,
+  .service-checklist {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-grid,
+  .process-grid,
+  .trust-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .header {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-grid,
+  .process-grid,
+  .reference-grid,
+  .before-after--three {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -396,6 +396,13 @@ Taksidan är ännu inte publicerad på main.
 
 ## Fortsatt utveckling
 
+- Färdigställt tjänstesidan Nyproduktion.
+- Utökat geografisk SEO-strategi till nordvästra Skåne.
+- Inkluderat generalentreprenad, totalentreprenad och underentreprenad.
+- Kompletterat CSS med responsiva breddkorrigeringar.
+- Genomfört visuell kontroll på mobil, surfplatta och dator.
+- Uppdaterat interna länkar och sitemap.
+
 ### Webbplats
 
 - [x] Ny startsida
@@ -444,6 +451,19 @@ Taksidan är ännu inte publicerad på main.
 - [ ] Samla in kundrecensioner
 - [ ] Fortsatt lokal SEO och organisk marknadsföring
 - [ ] Följ upp kundförfrågningar från hemsidan
+
+### Geografisk SEO-strategi
+
+- Nordvästra Skåne är huvudsakligt arbetsområde för samtliga tjänster.
+- Ängelholm är företagets bas och har extra lokal prioritet.
+- Södra Halland är ett kompletterande arbetsområde.
+- Större entreprenader kan utföras utanför ordinarie arbetsområde
+  efter överenskommelse.
+- Geografiska formuleringar ska anpassas efter tjänst och
+  sökintention.
+- Samtliga sidors SEO-titlar, metabeskrivningar, H1-rubriker,
+  innehåll och strukturerade data ska granskas före publicering.
+- Målet är fler relevanta offertförfrågningar och bygguppdrag.
 
 ### Målgrupper
 
